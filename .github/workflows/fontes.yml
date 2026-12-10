@@ -1,4 +1,4 @@
-name: Conferir fontes oficiais cadastradas
+name: Verify registered official sources
 on:
   schedule:
     - cron: '42 9 * * *'
@@ -17,20 +17,20 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Obter a coleção
+      - name: Check out the collection
         run: |
           gh auth setup-git
           git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
-      - name: Conferir fontes individuais
+      - name: Verify each official source
         run: python3 coleta/conferir_fontes.py
-      - name: Publicar versões coletadas e pendências
+      - name: Publish archived versions and outstanding checks
         if: ${{ !cancelled() && hashFiles('acompanhamento/ultima-execucao.json') != '' }}
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add acompanhamento
           if ! git diff --cached --quiet; then
-            git commit -m "Registrar conferência por fonte e preservar versões oficiais"
+            git commit -m "Record source checks and preserve official versions"
             git pull --rebase origin main
             git push origin HEAD:main
           fi

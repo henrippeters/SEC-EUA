@@ -1,4 +1,4 @@
-"""Coleta diária de fontes públicas cadastradas. Python 3, sem dependências."""
+"""Daily official source collection. Python 3 standard library."""
 import datetime as dt
 import hashlib
 import json
@@ -25,24 +25,24 @@ def save(p, obj):
 
 def fetch(url, ext, marker):
     if urllib.parse.urlsplit(url).scheme != "https" or urllib.parse.urlsplit(url).hostname not in HOSTS:
-        raise ValueError("Origem fora do cadastro")
+        raise ValueError("Unregistered source")
     req = urllib.request.Request(url, headers={"User-Agent":"Pesquisa documental publica Niara-BR/1.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         if urllib.parse.urlsplit(resp.geturl()).hostname not in HOSTS:
-            raise ValueError("Redirecionamento para outra origem")
+            raise ValueError("Redirect to a different source")
         data = resp.read(32 * 1024 * 1024 + 1)
     if not 500 < len(data) <= 32 * 1024 * 1024:
-        raise ValueError("Tamanho inesperado")
+        raise ValueError("Unexpected size")
     if ext == "pdf":
-        if not data.startswith(b"%PDF"): raise ValueError("PDF inválido")
+        if not data.startswith(b"%PDF"): raise ValueError("Invalid PDF")
     elif ext == "xml":
         ElementTree.fromstring(data)
     else:
-        if not re.search(br"<html\b", data, re.I): raise ValueError("HTML inválido")
+        if not re.search(br"<html\b", data, re.I): raise ValueError("Invalid HTML")
         if b'captcha challenge' in data.lower() or b'access to this page has been denied' in data.lower():
-            raise ValueError("Página de bloqueio")
+            raise ValueError("Access blocked")
     if marker and marker.encode("ascii").lower() not in data.lower().replace(b".", b""):
-        raise ValueError("Identificador esperado ausente")
+        raise ValueError("Expected identifier missing")
     return data
 
 def main():
@@ -67,17 +67,17 @@ def main():
                 folder.mkdir(exist_ok=True)
                 obj = folder / (digest + "." + ext)
                 if not obj.exists(): obj.write_bytes(data)
-                if hashlib.sha256(obj.read_bytes()).hexdigest() != digest: raise ValueError("Hash divergente")
+                if hashlib.sha256(obj.read_bytes()).hexdigest() != digest: raise ValueError("Hash mismatch")
                 index[url] = {"titulo": title, "sha256": digest, "sha256_anterior": previous,
                               "arquivo": obj.relative_to(ROOT).as_posix(), "data_observacao": DAY,
-                              "situacao": "coleta técnica; redação, vigência e efeitos a conferir"}
+                              "situacao": "Archived copy; temporal verification pending"}
             elif url not in index:
-                index[url] = {"titulo":title, "sha256":digest,"arquivo":"consultar o manifesto do pacote inicial","data_observacao":DAY,"situacao":"bytes coincidentes com o pacote inicial"}
+                index[url] = {"titulo":title, "sha256":digest,"arquivo":"See the initial archive manifest","data_observacao":DAY,"situacao":"Matches the initial archive"}
         except (OSError, ValueError, ElementTree.ParseError) as err:
             errors.append({"url":url,"erro":str(err)})
         time.sleep(0.35)
     save(OUT / "indice.json", index)
     save(OUT / "ultima-execucao.json", {"data":DAY,"fontes_previstas":len(sources),"conferidas":len(sources)-len(errors),"pendencias":errors})
-    if errors: raise SystemExit("Fontes pendentes: " + str(len(errors)))
+    if errors: raise SystemExit("Outstanding sources: " + str(len(errors)))
 
 if __name__ == "__main__": main()

@@ -2,57 +2,57 @@
   "https://www.govinfo.gov/content/pkg/COMPS-1884/pdf/COMPS-1884.pdf": {
     "titulo": "Securities Act of 1933",
     "sha256": "c67e553505b0329d7c00c49efc2503685cbb2b107883b025025320478522bfc8",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1885/pdf/COMPS-1885.pdf": {
     "titulo": "Securities Exchange Act of 1934",
     "sha256": "c7a620b624baa99be9e0edfbe7444081a6b6c838acc085464451192566b43ad8",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1879/pdf/COMPS-1879.pdf": {
     "titulo": "Investment Company Act of 1940",
     "sha256": "d184a894428d3c990e9857713079d9c20eb9d97ef08685d7b16334af3fc25a0b",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1878/pdf/COMPS-1878.pdf": {
     "titulo": "Investment Advisers Act of 1940",
     "sha256": "4362379c74b9d45faa5845f4bf668632bfc378ad79b079cf1686f88616f46953",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1888/pdf/COMPS-1888.pdf": {
     "titulo": "Trust Indenture Act of 1939",
     "sha256": "ed93d34cf3b8835481b048a654c5bb5f1eec99dcca0a266416b6cf00dcc3cb85",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1886/pdf/COMPS-1886.pdf": {
     "titulo": "Securities Investor Protection Act of 1970",
     "sha256": "156d12e61ef579334201189154d4faaae388b447431890d7685f7c15eff0609b",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol3/xml/CFR-2025-title17-vol3-part227.xml": {
     "titulo": "Regulation Crowdfunding",
     "sha256": "fa4e65c95be65f171bd347e4b976448a9121a7e462212434998d8dc978a62e5c",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   },
   "https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol3/xml/CFR-2025-title17-vol3-part230.xml": {
     "titulo": "General Rules and Regulations, Securities Act of 1933",
     "sha256": "04b00d914bf3f9b59541cb48fd927be9f8974ce9de3ecb1bf97245862e3fe9a7",
-    "arquivo": "consultar o manifesto do pacote inicial",
+    "arquivo": "See the initial archive manifest",
     "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "situacao": "Matches the initial archive"
   }
 }
