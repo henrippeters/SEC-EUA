@@ -8,17 +8,19 @@
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1885/pdf/COMPS-1885.pdf": {
     "titulo": "Securities Exchange Act of 1934",
-    "sha256": "c7a620b624baa99be9e0edfbe7444081a6b6c838acc085464451192566b43ad8",
-    "arquivo": "See the initial archive manifest",
-    "data_observacao": "2026-12-03",
-    "situacao": "Matches the initial archive"
+    "sha256": "56127b1b9cc72a6a326220bcb57faa577076c686cd965aff95f7a21f81147d03",
+    "sha256_anterior": "c7a620b624baa99be9e0edfbe7444081a6b6c838acc085464451192566b43ad8",
+    "arquivo": "acompanhamento/originais/56127b1b9cc72a6a326220bcb57faa577076c686cd965aff95f7a21f81147d03.pdf",
+    "data_observacao": "2026-12-18",
+    "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1879/pdf/COMPS-1879.pdf": {
     "titulo": "Investment Company Act of 1940",
-    "sha256": "d184a894428d3c990e9857713079d9c20eb9d97ef08685d7b16334af3fc25a0b",
-    "arquivo": "See the initial archive manifest",
-    "data_observacao": "2026-12-03",
-    "situacao": "Matches the initial archive"
+    "sha256": "ec8f62f06383a21c7e61f6424a68f2093d353400d03e3bde8b5966df4c21d504",
+    "sha256_anterior": "d184a894428d3c990e9857713079d9c20eb9d97ef08685d7b16334af3fc25a0b",
+    "arquivo": "acompanhamento/originais/ec8f62f06383a21c7e61f6424a68f2093d353400d03e3bde8b5966df4c21d504.pdf",
+    "data_observacao": "2026-12-18",
+    "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.govinfo.gov/content/pkg/COMPS-1878/pdf/COMPS-1878.pdf": {
     "titulo": "Investment Advisers Act of 1940",
